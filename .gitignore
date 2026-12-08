@@ -1,0 +1,49 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Tooling caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Browser-automation artifacts (investigating the portal)
+.playwright-mcp/
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# macOS system files
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+
+# Network capture files
+*.har
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Local logs
+*.log
+
+# Local AI development tools
+.qodo/ 

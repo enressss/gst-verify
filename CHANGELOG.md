@@ -1,0 +1,147 @@
+# Changelog
+
+GSTVerify is a customized version of the MIT-licensed gst-validator
+project. Historical releases below are retained from the upstream project.
+
+New GSTVerify changes are documented separately.
+
+## GSTVerify - Unreleased
+
+### Changed
+
+- Updated project branding and repository metadata.
+- Updated installation and contribution documentation.
+- Updated security reporting information.
+- Disabled inherited automatic package publishing.
+
+## [0.6.1](https://github.com/rahulgurujala/gst-validator/compare/v0.6.0...v0.6.1) (2026-10-07)
+
+
+### Chores
+
+* cut a release carrying the documentation corrections ([825aa46](https://github.com/rahulgurujala/gst-validator/commit/825aa46603c3106a44f3b7ebb4d2edd53df4a818))
+
+## [0.6.0](https://github.com/rahulgurujala/gst-validator/compare/v0.5.2...v0.6.0) (2026-10-07)
+
+
+### Added
+
+* keep a deployment inside what the portal tolerates ([7f4d991](https://github.com/rahulgurujala/gst-validator/commit/7f4d991dfaac847e18acb531f951bc5e35a4749f))
+* pace requests by default, and allow a proxy ([432efc9](https://github.com/rahulgurujala/gst-validator/commit/432efc908a6a875e08bf8036b5ba705c4d33b328))
+
+
+### Fixed
+
+* say when the portal's firewall has blocked the client ([902fc73](https://github.com/rahulgurujala/gst-validator/commit/902fc735b88d8223026b068ca0d6348cfdb9802e))
+
+## [0.5.2](https://github.com/rahulgurujala/gst-validator/compare/v0.5.1...v0.5.2) (2026-10-06)
+
+
+### Fixed
+
+* stop reporting every rejection as missing taxpayer details ([f5b7a13](https://github.com/rahulgurujala/gst-validator/commit/f5b7a13ad329b5962c86b02e1dbd854789700b10))
+
+## [0.5.1](https://github.com/rahulgurujala/gst-validator/compare/v0.5.0...v0.5.1) (2026-10-06)
+
+
+### Fixed
+
+* parse the composition list against a captured response ([b54b1c2](https://github.com/rahulgurujala/gst-validator/commit/b54b1c2db4ab406e5fe93fafb48f4bb18cafa1b9))
+
+## [0.5.0](https://github.com/rahulgurujala/gst-validator/compare/v0.4.0...v0.5.0) (2026-10-06)
+
+
+### Added
+
+* add the portal's six other public searches ([8be50a3](https://github.com/rahulgurujala/gst-validator/commit/8be50a38d9476b1ce0ac4fe6ccdbf3c41e289a79))
+
+
+### Fixed
+
+* correct three request shapes I had guessed rather than captured ([06bcebc](https://github.com/rahulgurujala/gst-validator/commit/06bcebca4100f31e058b597c953b05631bae38f4))
+* refuse a flag that belongs to another mode ([512c9e0](https://github.com/rahulgurujala/gst-validator/commit/512c9e060554dac2d11d3cb50510235240ab6432))
+
+## [0.4.0](https://github.com/rahulgurujala/gst-validator/compare/v0.3.0...v0.4.0) (2026-10-06)
+
+
+### Added
+
+* look up every GSTIN registered under a PAN ([2c04592](https://github.com/rahulgurujala/gst-validator/commit/2c04592143d334d26d55008237649725e2c69ae3))
+
+
+### Fixed
+
+* announce each failure once, and finish wiring the territory flag ([dfab168](https://github.com/rahulgurujala/gst-validator/commit/dfab1683b3b67a3c0406672a81221508fe4d310d))
+
+## [0.3.0](https://github.com/rahulgurujala/gst-validator/compare/v0.2.0...v0.3.0) (2026-10-06)
+
+
+### Added
+
+* add DiskCache so the CLI stops paying for the same lookup twice ([dd802d3](https://github.com/rahulgurujala/gst-validator/commit/dd802d3c12a092a87b95b07b15d4b7513704ec7c))
+* bulk validation, CSV and the output formats ([bd76b6f](https://github.com/rahulgurujala/gst-validator/commit/bd76b6f011aa65fd48e641dbd6aa446676a74ae9))
+* **cli:** add --version, batch input, and the on-disk cache ([756abdd](https://github.com/rahulgurujala/gst-validator/commit/756abdd7fa9f023e9bdba32b1e6a9c9d067043a9))
+
+
+### Fixed
+
+* accept GSTINs built on a TAN, which tax deductors use ([f62e7cd](https://github.com/rahulgurujala/gst-validator/commit/f62e7cd9b5ddb7149ce77ba5e9fc2f3b966f2745))
+* accept TDS and TCS registrations, which do not end in Z ([b1344ba](https://github.com/rahulgurujala/gst-validator/commit/b1344ba2d1bd688e108665b100ac70b1de51092d))
+* accept the non-resident OIDAR layout, and confirm the TDS and TCS forms ([c46aee8](https://github.com/rahulgurujala/gst-validator/commit/c46aee8c45edf61546816b1865de5970e6adaa62))
+* accept the UIN layout held by UN bodies and diplomatic missions ([e152884](https://github.com/rahulgurujala/gst-validator/commit/e152884216c5bf0d5056e1ad3e6b53c166ee5e70))
+* correct the help text, the CSV cells and the release gate ([7de4147](https://github.com/rahulgurujala/gst-validator/commit/7de4147f61869deaf0850ffc6fd261b16cb4b3aa))
+* correct the state code table and split the test suite ([c19ce97](https://github.com/rahulgurujala/gst-validator/commit/c19ce972f81b0d0cb4e0a5342a9b6bd028e2d5bf))
+* finish anonymising a fixture, and correct the issue templates ([df65de8](https://github.com/rahulgurujala/gst-validator/commit/df65de89ebc110eb02d84fdab738c4a0133ae18e))
+* make the taxpayer JSON shape consistent and complete ([39e5ed2](https://github.com/rahulgurujala/gst-validator/commit/39e5ed22895e638df0157d6074325964a9fe4fef))
+* read a CSV the way a spreadsheet actually writes one ([5c41e92](https://github.com/rahulgurujala/gst-validator/commit/5c41e921ae0bb04cbdebeff0bad84424dd8105a9))
+* read the portal's absent markers as unknown, and keep the cache harmless ([028a1c7](https://github.com/rahulgurujala/gst-validator/commit/028a1c70d0644fa8d4646f1f55c0555c45cae043))
+* refuse a cache key that would name a file outside the cache ([68b79b5](https://github.com/rahulgurujala/gst-validator/commit/68b79b51d60534e15ab74b147bb8b0f5d14d0e62))
+* repoint three dead navigation links at the top of the README ([e038916](https://github.com/rahulgurujala/gst-validator/commit/e0389160e3d7c1efebc2be3bfb0722a685131cde))
+* stop overwriting input columns named after enrichment fields ([2eed9dd](https://github.com/rahulgurujala/gst-validator/commit/2eed9dd1f25edecc9ea054641f07d461ae299750))
+* surface portal errors that are nested under "error" ([728b00a](https://github.com/rahulgurujala/gst-validator/commit/728b00aa8d1e7c7fc7b7d3198e102c6503d047b5))
+* survive a closed pipe, and say when a column is only validated ([b1671c2](https://github.com/rahulgurujala/gst-validator/commit/b1671c20f4036a59d96e9a506c09b2efbe21901b))
+* the manufacturer core business code is MFT, not MFR ([be4420b](https://github.com/rahulgurujala/gst-validator/commit/be4420b952bc5d0c386f7a68255918f036bb753f))
+
+## [0.2.0](https://github.com/rahulgurujala/gst-validator/compare/v0.1.1...v0.2.0) (2026-10-05)
+
+
+### Added
+
+* **cli:** render human output with rich, and keep stdout machine-readable ([b10510a](https://github.com/rahulgurujala/gst-validator/commit/b10510aef49d473eeae5fd2397f9abaa8d586132))
+* **cli:** show unmapped portal fields as readable pairs ([336501e](https://github.com/rahulgurujala/gst-validator/commit/336501e5067239679e67bb1a1551655c8dfdfcb8))
+
+
+### Fixed
+
+* **cli:** treat portal data and arguments as text, not rich markup ([124abc0](https://github.com/rahulgurujala/gst-validator/commit/124abc039ea69b3226042a068d3f959dcdbb308d))
+* correct two portal mappings that were guessed rather than verified ([50a57ea](https://github.com/rahulgurujala/gst-validator/commit/50a57ea3444921395466ed48dd6fde6a9e9158b0))
+
+## [0.1.1](https://github.com/rahulgurujala/gst-validator/compare/v0.1.0...v0.1.1) (2026-10-05)
+
+
+### Chores
+
+* release 0.1.1 ([c98a152](https://github.com/rahulgurujala/gst-validator/commit/c98a152a01e5f83050a20c26b62365a3939ab0f3))
+
+## [0.1.0] - 2026-10-05
+
+First release.
+
+### Added
+
+- `GSTIN` value object: format and mod-36 checksum validation, with state,
+  PAN, entity type and registration sequence decoded from the number.
+- `GSTClient` and `AsyncGSTClient` over httpx, covering the captcha-gated
+  `taxpayerDetails` lookup plus three endpoints that need no captcha:
+  `goodservice`, `dropdownfinyear` and `taxpayerProfileDetails`.
+- Structured results: `TaxpayerDetails`, `TaxpayerProfile`, `Address`,
+  `Jurisdiction`, `GoodsOrService`, `FinancialYear`, `FilingPreference`, with
+  dates parsed and `"NA"` / `""` normalised to `None`.
+- `Captcha` with `content`, `base64` and `data_uri`, so the image can be
+  solved in a browser or by a service.
+- Process-wide `TTLCache` behind a `TaxpayerCache` protocol, plus `NullCache`.
+- `gst-validator` CLI: offline validation, table / JSON / raw output, captcha
+  as a file or data URI, cache control.
+- Strict typing throughout, shipped with `py.typed`.
+
+[0.1.0]: https://github.com/rahulgurujala/gst-validator/releases/tag/v0.1.0
