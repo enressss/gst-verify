@@ -945,7 +945,9 @@ def main(argv: Sequence[str] | None = None) -> int:
 
     try:
         with _destination(args.output):
-            return _dispatch(args, fmt)
+            result = _dispatch(args, fmt)
+            sys.stdout.flush()
+            return result
     except (EOFError, KeyboardInterrupt):
         err.print("[warn]aborted[/]")
         return 130
