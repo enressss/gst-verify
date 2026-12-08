@@ -8,13 +8,12 @@
 ## GSTVerify
 
 **Validate Indian GSTINs offline and pull taxpayer details from the public GST portal.**
-
 [![Python](https://img.shields.io/badge/python-3.13%2B-blue)](#install)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Typed](https://img.shields.io/badge/typing-strict-blue)](https://peps.python.org/pep-0561/)
+[![CI](https://github.com/enressss/gst-verify/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/enressss/gst-verify/actions/workflows/ci.yml)
 
 [Install](#install) · [CLI](docs/cli.md) · [Library](docs/library.md) · [Data](docs/library.md#what-you-get-back) · [Contributing](#contributing)
-
 </div>
 
 GSTVerify is a customized version of [gst-validator](https://github.com/rahulgurujala/gst-validator), originally authored by Rahul Gurujala and distributed under the MIT license. The GSTVerify repository is maintained by Aditya Pandey.
@@ -144,7 +143,6 @@ GSTIN.is_valid("27AAACR5055K1Z7")  # True, offline
 for row in validate_many(["27AAACR5055K1Z7", "nope"]):
     print(row.value, row.is_valid, row.error)
 ```
-
 
 ## Install
 
